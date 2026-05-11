@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Thread Duplicate"
+  short_description: "Copy threads to workspaces"
+  default_prompt: "Use $codex-thread-duplicate to copy a Codex Desktop thread into a target workspace while keeping the original."
